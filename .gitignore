@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Dataset - exclude images but keep structure
+data/generated/images/*.jpg
+data/generated/images/*.png
+data/generated/images/*.jpeg
+data/raw/hdri/*.hdr
+data/raw/hdri/*.exr
+
+# Keep directory structure with .gitkeep
+!data/generated/images/.gitkeep
+!data/raw/hdri/.gitkeep
+
+# Model checkpoints (too large)
+checkpoints/*.pth
+!checkpoints/.gitkeep
+
+# ONNX models
+models_onnx/*.onnx
+!models_onnx/.gitkeep
+
+# Results and logs
+results/
+runs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~data/raw/*.exr
+data/raw/*.hdr
